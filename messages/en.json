@@ -1,0 +1,137 @@
+{
+  "common": {
+    "search": "Search",
+    "readMore": "Read more",
+    "loading": "Loading...",
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "moreFilters": "More filters",
+    "clearFilters": "Clear filters",
+    "resultsCount": "{count} results"
+  },
+  "nav": {
+    "home": "Home",
+    "news": "News",
+    "knowledge": "Knowledge",
+    "guides": "Guides",
+    "prompts": "Prompt Library",
+    "courses": "Course Library",
+    "events": "Events",
+    "resources": "Listen, Read & Watch",
+    "skipToContent": "Skip to content"
+  },
+  "home": {
+    "hero": {
+      "title": "The Power of the Prompt",
+      "subtitle": "News & Knowledge",
+      "description": "Your source for the latest knowledge on AI, prompts and digital transformation",
+      "ctaNews": "Explore news",
+      "ctaCourses": "View courses"
+    },
+    "latestPosts": "Latest from the AI world",
+    "categories": "Explore categories",
+    "featured": "Featured"
+  },
+  "articles": {
+    "news": {
+      "title": "News",
+      "subtitle": "Stay updated with the latest news from the AI world",
+      "description": "The latest news about artificial intelligence, machine learning and digital transformation"
+    },
+    "knowledge": {
+      "title": "Knowledge",
+      "subtitle": "In-depth articles about AI concepts and technologies",
+      "description": "Understandable explanations of AI concepts and technologies"
+    },
+    "guides": {
+      "title": "Guides",
+      "subtitle": "Practical guides to get started with AI",
+      "description": "Step-by-step guides to use AI tools effectively"
+    },
+    "relatedArticles": "Related articles",
+    "noResults": "No articles found",
+    "allCategories": "All categories"
+  },
+  "prompts": {
+    "title": "Prompt Library",
+    "subtitle": "Find the perfect prompt for any task. Copy, customize and use.",
+    "featured": "Popular prompts",
+    "noResults": "No prompts found with selected filters",
+    "copied": "Copied!",
+    "copy": "Copy",
+    "variables": "Variables",
+    "tips": "Usage tips",
+    "exampleOutput": "Example output"
+  },
+  "courses": {
+    "title": "Course Library",
+    "subtitle": "Find the perfect AI course for you or your team",
+    "noResults": "No courses found with selected filters",
+    "benefits": "What you'll learn",
+    "practicalInfo": "Practical information",
+    "aboutProvider": "About the provider",
+    "signUp": "Sign up"
+  },
+  "events": {
+    "title": "Events",
+    "subtitle": "Find AI events, workshops and conferences",
+    "upcoming": "Upcoming events",
+    "noEvents": "No upcoming events",
+    "spotsLeft": "{count} spots left",
+    "soldOut": "Sold out",
+    "register": "Register",
+    "addToCalendar": "Add to calendar",
+    "speakers": "Speakers",
+    "program": "Program",
+    "practicalInfo": "Practical information"
+  },
+  "resources": {
+    "title": "Listen, Read & Watch",
+    "subtitle": "The best resources to learn about AI",
+    "viewAll": "View all",
+    "visitWebsite": "Visit website",
+    "visitYouTube": "Visit channel on YouTube",
+    "moreInfo": "More info",
+    "pages": "pages",
+    "videos": "videos",
+    "featuredThisMonth": "Featured this month",
+    "openInSpotify": "Open {title} in Spotify",
+    "openInApple": "Open {title} in Apple Podcasts",
+    "buyOnAmazon": "Buy {title} on Amazon",
+    "buyOnSaxo": "Buy {title} on Saxo",
+    "visitChannel": "Visit {title} on YouTube",
+    "filterByLanguage": "Language",
+    "filterByTopic": "Topic",
+    "filterByRating": "Rating",
+    "allLanguages": "All languages",
+    "allTopics": "All topics",
+    "allRatings": "All ratings",
+    "resourcesCount": "{count} resources",
+    "categories": {
+      "podcast": {
+        "title": "Podcasts",
+        "description": "Listen to the best AI podcasts",
+        "countLabel": "podcasts"
+      },
+      "bog": {
+        "title": "Books",
+        "description": "The best books on AI and technology",
+        "countLabel": "books"
+      },
+      "youtube": {
+        "title": "YouTube",
+        "description": "Channels you should follow",
+        "countLabel": "channels"
+      }
+    }
+  },
+  "footer": {
+    "copyright": "All rights reserved"
+  },
+  "accessibility": {
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "languageSelect": "Select language",
+    "currentLanguage": "Current language: English"
+  }
+}

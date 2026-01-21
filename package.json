@@ -1,0 +1,39 @@
+{
+  "name": "learnai-nu",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "seed": "tsx --env-file=.env.local scripts/seed-data.ts",
+    "seed:news": "tsx --env-file=.env.local scripts/seed-weekly-news.ts"
+  },
+  "dependencies": {
+    "clsx": "^2.1.0",
+    "firebase": "^10.8.0",
+    "firebase-admin": "^12.0.0",
+    "lucide-react": "^0.344.0",
+    "next": "14.2.0",
+    "next-intl": "^3.9.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tailwind-merge": "^2.2.0",
+    "use-debounce": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "^10.4.17",
+    "eslint": "^8.56.0",
+    "eslint-config-next": "14.2.0",
+    "firebase-tools": "^15.3.1",
+    "postcss": "^8.4.35",
+    "tailwindcss": "^3.4.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.3.3"
+  }
+}

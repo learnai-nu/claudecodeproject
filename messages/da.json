@@ -1,0 +1,137 @@
+{
+  "common": {
+    "search": "Søg",
+    "readMore": "Læs mere",
+    "loading": "Indlæser...",
+    "showMore": "Vis flere",
+    "showLess": "Vis færre",
+    "moreFilters": "Flere filtre",
+    "clearFilters": "Ryd filtre",
+    "resultsCount": "{count} resultater"
+  },
+  "nav": {
+    "home": "Forside",
+    "news": "Nyheder",
+    "knowledge": "Viden",
+    "guides": "Guides",
+    "prompts": "Promptbibliotek",
+    "courses": "Kursusbibliotek",
+    "events": "Events",
+    "resources": "Lyt, Læs & Se",
+    "skipToContent": "Spring til indhold"
+  },
+  "home": {
+    "hero": {
+      "title": "The Power of the Prompt",
+      "subtitle": "News & Knowledge",
+      "description": "Din kilde til den nyeste viden om AI, prompts og digital transformation",
+      "ctaNews": "Udforsk nyheder",
+      "ctaCourses": "Se kurser"
+    },
+    "latestPosts": "Seneste fra AI-verdenen",
+    "categories": "Udforsk kategorier",
+    "featured": "Fremhævet"
+  },
+  "articles": {
+    "news": {
+      "title": "Nyheder",
+      "subtitle": "Hold dig opdateret med de seneste nyheder fra AI-verdenen",
+      "description": "De seneste nyheder om kunstig intelligens, maskinlæring og digital transformation"
+    },
+    "knowledge": {
+      "title": "Viden",
+      "subtitle": "Dybdegående artikler om AI-koncepter og teknologier",
+      "description": "Forståelige forklaringer af AI-koncepter og teknologier"
+    },
+    "guides": {
+      "title": "Guides",
+      "subtitle": "Praktiske vejledninger til at komme i gang med AI",
+      "description": "Step-by-step guides til at bruge AI-værktøjer effektivt"
+    },
+    "relatedArticles": "Relaterede artikler",
+    "noResults": "Ingen artikler fundet",
+    "allCategories": "Alle kategorier"
+  },
+  "prompts": {
+    "title": "Promptbibliotek",
+    "subtitle": "Find den perfekte prompt til enhver opgave. Kopier, tilpas og brug.",
+    "featured": "Populære prompts",
+    "noResults": "Ingen prompts fundet med de valgte filtre",
+    "copied": "Kopieret!",
+    "copy": "Kopier",
+    "variables": "Variabler",
+    "tips": "Tips til brug",
+    "exampleOutput": "Eksempel på output"
+  },
+  "courses": {
+    "title": "Kursusbibliotek",
+    "subtitle": "Find det perfekte AI-kursus til dig eller dit team",
+    "noResults": "Ingen kurser fundet med de valgte filtre",
+    "benefits": "Det får du ud af kurset",
+    "practicalInfo": "Praktisk information",
+    "aboutProvider": "Om udbyderen",
+    "signUp": "Tilmeld dig"
+  },
+  "events": {
+    "title": "Events",
+    "subtitle": "Find AI-events, workshops og konferencer",
+    "upcoming": "Kommende events",
+    "noEvents": "Ingen kommende events",
+    "spotsLeft": "{count} pladser tilbage",
+    "soldOut": "Udsolgt",
+    "register": "Tilmeld dig",
+    "addToCalendar": "Tilføj til kalender",
+    "speakers": "Talere",
+    "program": "Program",
+    "practicalInfo": "Praktisk information"
+  },
+  "resources": {
+    "title": "Lyt, Læs & Se",
+    "subtitle": "De bedste ressourcer til at lære om AI",
+    "viewAll": "Se alle",
+    "visitWebsite": "Besøg website",
+    "visitYouTube": "Besøg kanal på YouTube",
+    "moreInfo": "Mere info",
+    "pages": "sider",
+    "videos": "videoer",
+    "featuredThisMonth": "Anbefalet denne måned",
+    "openInSpotify": "Åbn {title} i Spotify",
+    "openInApple": "Åbn {title} i Apple Podcasts",
+    "buyOnAmazon": "Køb {title} på Amazon",
+    "buyOnSaxo": "Køb {title} på Saxo",
+    "visitChannel": "Besøg {title} på YouTube",
+    "filterByLanguage": "Sprog",
+    "filterByTopic": "Emne",
+    "filterByRating": "Rating",
+    "allLanguages": "Alle sprog",
+    "allTopics": "Alle emner",
+    "allRatings": "Alle ratings",
+    "resourcesCount": "{count} ressourcer",
+    "categories": {
+      "podcast": {
+        "title": "Podcasts",
+        "description": "Lyt til de bedste AI-podcasts",
+        "countLabel": "podcasts"
+      },
+      "bog": {
+        "title": "Bøger",
+        "description": "De bedste bøger om AI og teknologi",
+        "countLabel": "bøger"
+      },
+      "youtube": {
+        "title": "YouTube",
+        "description": "Kanaler du skal følge",
+        "countLabel": "kanaler"
+      }
+    }
+  },
+  "footer": {
+    "copyright": "Alle rettigheder forbeholdes"
+  },
+  "accessibility": {
+    "menuOpen": "Åbn menu",
+    "menuClose": "Luk menu",
+    "languageSelect": "Vælg sprog",
+    "currentLanguage": "Nuværende sprog: Dansk"
+  }
+}
